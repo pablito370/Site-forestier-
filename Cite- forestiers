@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artisan Forestier Lozérien</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* BOUTON */
+.btn {
+    display: inline-block;
+    background: #ff6600;
+    color: white;
+    padding: 15px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: #2e7d32;
+}
+
+/* SERVICES */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* CONTACT */
+.contact {
+    background: #2e7d32;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Artisan Forestier Lozérien</h1>
+    <p>Abattage - Débitage - Débroussaillage - Bois de chauffage</p>
+    <a class="btn" href="tel:0697721445">📞 Appeler maintenant</a>
+</header>
+
+<section>
+    <h2>Nos services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>🌲 Abattage d’arbres</h3>
+            <p>Abattage sécurisé d’arbres dangereux ou encombrants.</p>
+        </div>
+        <div class="card">
+            <h3>🪚 Débitage</h3>
+            <p>Découpe et préparation du bois selon vos besoins.</p>
+        </div>
+        <div class="card">
+            <h3>🔥 Bois de chauffage</h3>
+            <p>Vente de bois et petit bois pour allumage.</p>
+        </div>
+        <div class="card">
+            <h3>🌿 Débroussaillage</h3>
+            <p>Nettoyage de terrain et prévention incendie.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Pourquoi nous choisir ?</h2>
+    <ul>
+        <li>✔ Travail rapide et soigné</li>
+        <li>✔ Intervention sécurisée</li>
+        <li>✔ Devis gratuit</li>
+        <li>✔ Disponible 7j/7</li>
+    </ul>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <p>📍 Mende et Lozère</p>
+    <p>📞 06 97 72 14 45</p>
+</section>
+
+<footer>
+    <p>© 2026 Artisan Forestier Lozérien</p>
+</footer>
+
+</body>
+</html>
